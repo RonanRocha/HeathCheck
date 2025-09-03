@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RPA.CheckServices.CLI": {
+      "commandName": "Project",
+      "commandLineArgs": "check -p rpa "
+    }
+  }
+}
